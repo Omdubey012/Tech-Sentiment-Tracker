@@ -1,0 +1,27 @@
+# Node
+node_modules/
+.next/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# SQLite
+*.db
+*.sqlite3
+
+# OS
+.DS_Store
+
+# IDEs
+.idea/
+.vscode/
+
+# Build logs
+build.log

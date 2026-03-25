@@ -1,0 +1,11 @@
+**/node_modules
+**/.next
+**/.git
+**/.idea
+**/__pycache__
+**/*.pyc
+**/*.pyo
+**/venv
+**/.env
+**/.DS_Store
+sentiment_tracker.db
